@@ -7,7 +7,6 @@
 ![Node-RED](https://img.shields.io/badge/Node--RED-Dashboard-F07167?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-Java-0081A7?style=flat-square)
 
-Projet réalisé dans le cadre du module **IoT** — ISET Charguia, année universitaire 2026/2027.
 
 ---
 
